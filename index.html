@@ -1,0 +1,1844 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="EducSex Villa Victoria: plataforma educativa sobre salud sexual y reproductiva, derechos, prevención y orientación para jóvenes.">
+
+<title>EducSex | Villa Victoria</title>
+
+<!-- BOOTSTRAP -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- ICONOS -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<!-- MAPA -->
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<!-- ESTILOS -->
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ================================= -->
+<!-- BARRA DE NAVEGACIÓN -->
+<!-- ================================= -->
+
+<header class="topbar">
+
+<nav class="navbar navbar-expand-xl container">
+
+<a class="navbar-brand d-flex align-items-center gap-2" href="#" data-view="inicio">
+
+<div class="brand-mark">
+<i class="bi bi-heart-pulse-fill"></i>
+</div>
+
+<div>
+<strong>EDUCSEX</strong>
+<small class="d-block">Villa Victoria</small>
+</div>
+
+</a>
+
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+
+<div class="collapse navbar-collapse" id="menuPrincipal">
+
+<ul class="navbar-nav ms-auto align-items-xl-center">
+
+<li class="nav-item">
+<a class="nav-link active" href="#" data-view="inicio">Inicio</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-view="aprende">Aprende</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-view="normativa">Derechos</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-view="mitos">Mitos</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-view="centros">Centros</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-view="estadisticas">Estadísticas</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-view="cuestionario">Evaluación</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#" data-view="chat">Orientación</a>
+</li>
+
+<li class="nav-item ms-xl-2">
+
+<button class="btn btn-outline-brand btn-sm" id="openAuth">
+
+<i class="bi bi-person-circle"></i>
+Ingresar
+
+</button>
+
+</li>
+
+</ul>
+
+</div>
+
+</nav>
+
+</header>
+
+
+
+<main>
+
+
+<!-- ================================= -->
+<!-- 1. INICIO -->
+<!-- ================================= -->
+
+<section class="view active" id="view-inicio">
+
+
+<div class="hero container">
+
+<div class="row align-items-center g-4">
+
+
+<div class="col-lg-7">
+
+<span class="eyebrow">
+
+<i class="bi bi-stars"></i>
+
+EDUCACIÓN · INFORMACIÓN · PREVENCIÓN
+
+</span>
+
+
+<h1>
+
+Tu futuro importa.
+
+<br>
+
+<span>Infórmate, decide y cuídate.</span>
+
+</h1>
+
+
+<p class="lead">
+
+Bienvenido a EducSex Villa Victoria, un espacio educativo creado para brindar información confiable sobre salud sexual y reproductiva, embarazo adolescente, derechos y redes de apoyo.
+
+</p>
+
+
+<div class="d-flex flex-wrap gap-3 mt-4">
+
+<button class="btn btn-brand btn-lg" data-view="aprende">
+
+<i class="bi bi-book-half"></i>
+
+Comenzar a aprender
+
+</button>
+
+
+<button class="btn btn-soft btn-lg" data-view="centros">
+
+<i class="bi bi-geo-alt"></i>
+
+Buscar apoyo
+
+</button>
+
+</div>
+
+
+<div class="trust-line mt-4">
+
+<i class="bi bi-shield-check"></i>
+
+Información educativa y respetuosa para jóvenes.
+
+</div>
+
+
+</div>
+
+
+<div class="col-lg-5 mascot-stage">
+
+<div class="bubble bubble-one">
+¡Hola! Soy Sesito.
+</div>
+
+
+<img
+src="assets/sesito-saluda.png"
+class="mascot mascot-hero"
+alt="Sesito saludando"
+>
+
+
+<div class="bubble bubble-two">
+¡Aprendamos juntos!
+</div>
+
+
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<!-- ACCESOS PRINCIPALES -->
+
+<div class="container pb-5">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">EXPLORA EDUCSEX</span>
+
+<h2>Un espacio para aprender sin prejuicios</h2>
+
+<p>
+
+Encuentra información, resuelve dudas y conoce las opciones de apoyo.
+
+</p>
+
+</div>
+
+
+
+<div class="row g-4">
+
+
+<div class="col-md-4">
+
+<button class="feature-card w-100" data-view="aprende">
+
+<span class="feature-icon pink">
+
+<i class="bi bi-book-half"></i>
+
+</span>
+
+<h3>Aprende</h3>
+
+<p>
+
+Conoce temas de salud sexual y reproductiva, prevención y bienestar.
+
+</p>
+
+<span>Explorar →</span>
+
+</button>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<button class="feature-card w-100" data-view="mitos">
+
+<span class="feature-icon lilac">
+
+<i class="bi bi-lightbulb"></i>
+
+</span>
+
+<h3>Mitos y realidades</h3>
+
+<p>
+
+Identifica información falsa y descubre explicaciones confiables.
+
+</p>
+
+<span>Descubrir →</span>
+
+</button>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<button class="feature-card w-100" data-view="centros">
+
+<span class="feature-icon mint">
+
+<i class="bi bi-geo-alt"></i>
+
+</span>
+
+<h3>Centros de apoyo</h3>
+
+<p>
+
+Consulta opciones de atención médica y orientación.
+
+</p>
+
+<span>Encontrar apoyo →</span>
+
+</button>
+
+</div>
+
+
+</div>
+
+
+
+<!-- PRESENTACIÓN SESITO -->
+
+<div class="mascot-strip">
+
+<img src="assets/sesito-frente.png" alt="Sesito de frente">
+
+<div>
+
+<h3>¡Sesito está aquí para acompañarte!</h3>
+
+<p>
+
+Aprender sobre tu bienestar es importante. Explora cada sección y encuentra información que te ayude a tomar decisiones informadas.
+
+</p>
+
+</div>
+
+<button class="btn btn-brand" data-view="chat">
+
+Hablar con Sesito
+
+</button>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- 2. APRENDE -->
+<!-- ================================= -->
+
+
+<section class="view container page-section" id="view-aprende">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">APRENDE A TU RITMO</span>
+
+<h2>Educación sexual integral</h2>
+
+<p>
+
+Conocer tu salud y tus derechos permite tomar decisiones informadas.
+
+</p>
+
+</div>
+
+
+
+<div class="sesito-learning">
+
+<img src="assets/sesito-grande.png" alt="Sesito">
+
+<div>
+
+<h3>¡Hola! Soy Sesito.</h3>
+
+<p>
+
+Te acompañaré durante este recorrido. Aquí encontrarás información clara, educativa y respetuosa.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="row g-4">
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<div class="info-icon">
+
+<i class="bi bi-heart-pulse"></i>
+
+</div>
+
+<h3>Salud sexual y reproductiva</h3>
+
+<p>
+
+Es un estado de bienestar físico, emocional y social relacionado con la sexualidad y la reproducción. Incluye recibir información, prevención, atención médica y respeto a las decisiones personales.
+
+</p>
+
+</article>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<div class="info-icon">
+
+<i class="bi bi-shield-check"></i>
+
+</div>
+
+<h3>Prevención y autocuidado</h3>
+
+<p>
+
+El autocuidado incluye informarse, reconocer situaciones de riesgo, acudir a revisiones médicas y conocer las opciones de prevención disponibles.
+
+</p>
+
+</article>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<div class="info-icon">
+
+<i class="bi bi-people"></i>
+
+</div>
+
+<h3>Relaciones saludables</h3>
+
+<p>
+
+Una relación saludable se construye con respeto, confianza, comunicación, igualdad y libertad. Nadie debe presionar, controlar o manipular a otra persona.
+
+</p>
+
+</article>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<div class="info-icon">
+
+<i class="bi bi-calendar-heart"></i>
+
+</div>
+
+<h3>Embarazo adolescente</h3>
+
+<p>
+
+El embarazo durante la adolescencia puede representar desafíos relacionados con la salud, la educación, la economía y el bienestar emocional. Es importante contar con información, prevención y redes de apoyo.
+
+</p>
+
+</article>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<div class="info-icon">
+
+<i class="bi bi-chat-heart"></i>
+
+</div>
+
+<h3>Consentimiento</h3>
+
+<p>
+
+El consentimiento debe ser libre, informado y voluntario. Puede retirarse en cualquier momento. Las decisiones personales deben ser respetadas.
+
+</p>
+
+</article>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<div class="info-icon">
+
+<i class="bi bi-hospital"></i>
+
+</div>
+
+<h3>Atención médica</h3>
+
+<p>
+
+El personal de salud puede brindar orientación sobre métodos anticonceptivos, prevención de infecciones de transmisión sexual y servicios de salud sexual y reproductiva.
+
+</p>
+
+</article>
+
+</div>
+
+
+</div>
+
+
+
+<div class="notice mt-4">
+
+<i class="bi bi-info-circle-fill"></i>
+
+<div>
+
+La información educativa no sustituye una consulta médica. Para dudas personales, acude a profesionales de salud.
+
+</div>
+
+</div>
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- 3. DERECHOS Y NORMATIVA -->
+<!-- ================================= -->
+
+
+<section class="view container page-section" id="view-normativa">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">INFORMACIÓN Y DERECHOS</span>
+
+<h2>Derechos sexuales y reproductivos</h2>
+
+<p>
+
+Todas las personas tienen derecho a recibir información y atención respetuosa.
+
+</p>
+
+</div>
+
+
+
+<div class="row g-4">
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<h3><i class="bi bi-person-check"></i> Derecho a decidir</h3>
+
+<p>
+
+Toda persona tiene derecho a tomar decisiones libres e informadas sobre su cuerpo, sin violencia, discriminación ni presión.
+
+</p>
+
+</article>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<h3><i class="bi bi-book"></i> Derecho a la información</h3>
+
+<p>
+
+Las personas tienen derecho a recibir información científica, clara, accesible y adecuada para tomar decisiones responsables.
+
+</p>
+
+</article>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<h3><i class="bi bi-lock"></i> Derecho a la privacidad</h3>
+
+<p>
+
+La información personal relacionada con la salud debe recibir un trato confidencial conforme a las disposiciones aplicables.
+
+</p>
+
+</article>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<article class="info-card">
+
+<h3><i class="bi bi-hospital"></i> Derecho a la atención</h3>
+
+<p>
+
+Todas las personas tienen derecho a recibir servicios de salud con respeto, calidad y sin discriminación.
+
+</p>
+
+</article>
+
+</div>
+
+
+</div>
+
+
+
+<div class="section-heading mt-5">
+
+<span class="eyebrow">BIENESTAR Y PROYECTO DE VIDA</span>
+
+<h2>¿Cómo puede impactar el embarazo temprano?</h2>
+
+</div>
+
+
+
+<div class="row g-4">
+
+
+<div class="col-md-4">
+
+<div class="info-card">
+
+<h3>Educación</h3>
+
+<p>
+
+Puede generar dificultades para continuar los estudios debido a nuevas responsabilidades y necesidades de cuidado.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<div class="info-card">
+
+<h3>Economía</h3>
+
+<p>
+
+Puede representar nuevas responsabilidades económicas y la necesidad de redes familiares e institucionales de apoyo.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<div class="info-card">
+
+<h3>Bienestar emocional</h3>
+
+<p>
+
+Puede implicar cambios emocionales y sociales. El acompañamiento respetuoso y el acceso a servicios de salud son importantes.
+
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<div class="info-card mt-4">
+
+<h3>Instituciones de referencia</h3>
+
+<p>
+
+El proyecto considera como fuentes y referencias institucionales al IMSS-Bienestar, la Secretaría de Salud del Estado de México y los servicios de atención de Villa Victoria.
+
+</p>
+
+<a href="https://www.imssbienestar.gob.mx/" target="_blank" rel="noopener">
+
+Consultar IMSS-Bienestar
+
+</a>
+
+<br>
+
+<a href="https://salud.edomex.gob.mx/" target="_blank" rel="noopener">
+
+Consultar Secretaría de Salud del Estado de México
+
+</a>
+
+</div>
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- 4. MITOS Y REALIDADES -->
+<!-- ================================= -->
+
+
+<section class="view container page-section" id="view-mitos">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">APRENDE A DISTINGUIR</span>
+
+<h2>Mitos y realidades</h2>
+
+<p>
+
+Selecciona una tarjeta para descubrir la explicación.
+
+</p>
+
+</div>
+
+
+
+<div class="row g-3" id="mythGrid"></div>
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- 5. CENTROS DE APOYO -->
+<!-- ================================= -->
+
+
+<section class="view container page-section" id="view-centros">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">REDES DE APOYO</span>
+
+<h2>Centros de atención médica</h2>
+
+<p>
+
+Consulta ubicaciones de servicios de salud y opciones de orientación.
+
+</p>
+
+</div>
+
+
+
+<div class="notice mb-4">
+
+<i class="bi bi-info-circle-fill"></i>
+
+<div>
+
+Los centros deben ser verificados por el equipo antes de incorporarse. Confirma dirección, horarios y servicios disponibles.
+
+</div>
+
+</div>
+
+
+
+<div class="d-flex flex-wrap gap-2 mb-3">
+
+<button class="btn btn-brand" id="locateMe">
+
+<i class="bi bi-crosshair"></i>
+
+Usar mi ubicación
+
+</button>
+
+
+
+<a class="btn btn-soft"
+href="https://www.google.com/maps/search/centros+de+salud+Villa+Victoria+Estado+de+Mexico"
+target="_blank"
+rel="noopener">
+
+<i class="bi bi-map"></i>
+
+Buscar en Google Maps
+
+</a>
+
+
+</div>
+
+
+
+<div id="map"></div>
+
+
+
+<div class="section-heading mt-5">
+
+<h2>Directorio de centros</h2>
+
+<p>Centros registrados y verificados por el administrador.</p>
+
+</div>
+
+
+
+<div class="row g-3" id="centerList"></div>
+
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- 6. ESTADÍSTICAS E IMPACTO -->
+<!-- ================================= -->
+
+
+<section class="view container page-section" id="view-estadisticas">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">INFORMACIÓN INSTITUCIONAL</span>
+
+<h2>Estadísticas e impacto</h2>
+
+<p>
+
+Conoce la importancia de analizar el embarazo adolescente desde una perspectiva social y geográfica.
+
+</p>
+
+</div>
+
+
+
+<div class="row g-4">
+
+
+<div class="col-lg-7">
+
+<div class="info-card h-100">
+
+<h3>
+
+<i class="bi bi-bar-chart-line"></i>
+
+Embarazo adolescente en Villa Victoria
+
+</h3>
+
+<p>
+
+La información estadística permite conocer las características de la población y comprender las necesidades de atención y prevención.
+
+</p>
+
+
+<div class="data-placeholder">
+
+<i class="bi bi-clipboard-data"></i>
+
+<strong>Información oficial pendiente de integrar</strong>
+
+<span>
+
+Agregar cifras verificadas de INEGI y Secretaría de Salud del Estado de México.
+
+</span>
+
+</div>
+
+
+<p class="mt-3">
+
+Cada indicador debe incluir año, fuente, población de referencia y ámbito geográfico.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="col-lg-5">
+
+<div class="info-card h-100">
+
+<h3>Variables de análisis</h3>
+
+<ul class="list-group list-group-flush">
+
+<li class="list-group-item">Edad de la población.</li>
+
+<li class="list-group-item">Nivel educativo.</li>
+
+<li class="list-group-item">Condiciones socioeconómicas.</li>
+
+<li class="list-group-item">Localidad y ubicación geográfica.</li>
+
+<li class="list-group-item">Acceso a servicios de salud.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<div class="section-heading mt-5">
+
+<h2>Fuentes oficiales de consulta</h2>
+
+<p>
+
+Consulta las instituciones responsables de proporcionar información estadística y sanitaria.
+
+</p>
+
+</div>
+
+
+
+<div class="row g-3">
+
+
+<div class="col-md-6">
+
+<a class="source-card d-block text-decoration-none"
+href="https://www.inegi.org.mx/"
+target="_blank"
+rel="noopener">
+
+<i class="bi bi-bar-chart-fill"></i>
+
+<h3>INEGI</h3>
+
+<p>Información estadística y sociodemográfica.</p>
+
+<span>Consultar sitio oficial →</span>
+
+</a>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<a class="source-card d-block text-decoration-none"
+href="https://salud.edomex.gob.mx/"
+target="_blank"
+rel="noopener">
+
+<i class="bi bi-hospital"></i>
+
+<h3>Secretaría de Salud del Estado de México</h3>
+
+<p>Información y servicios de salud.</p>
+
+<span>Consultar sitio oficial →</span>
+
+</a>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<a class="source-card d-block text-decoration-none"
+href="https://www.imssbienestar.gob.mx/"
+target="_blank"
+rel="noopener">
+
+<i class="bi bi-heart-pulse"></i>
+
+<h3>IMSS-Bienestar</h3>
+
+<p>Información sobre servicios de salud.</p>
+
+<span>Consultar sitio oficial →</span>
+
+</a>
+
+</div>
+
+
+
+<div class="col-md-6">
+
+<a class="source-card d-block text-decoration-none"
+href="https://www.gob.mx/salud"
+target="_blank"
+rel="noopener">
+
+<i class="bi bi-info-circle"></i>
+
+<h3>Secretaría de Salud</h3>
+
+<p>Información institucional y sanitaria.</p>
+
+<span>Consultar sitio oficial →</span>
+
+</a>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- 7. CUESTIONARIO -->
+<!-- ================================= -->
+
+
+<section class="view container page-section" id="view-cuestionario">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">EVALUACIÓN Y APRENDIZAJE</span>
+
+<h2>¿Qué tanto aprendiste?</h2>
+
+<p>
+
+Contesta las preguntas y descubre cuánto sabes sobre los temas revisados.
+
+</p>
+
+</div>
+
+
+
+<div class="quiz-panel">
+
+
+<div class="d-flex justify-content-between mb-3">
+
+<span id="questionCounter">Pregunta 1 de 5</span>
+
+<span><i class="bi bi-award"></i> EducSex</span>
+
+</div>
+
+
+
+<div class="progress mb-4">
+
+<div class="progress-bar" id="quizProgress" style="width:20%"></div>
+
+</div>
+
+
+
+<h3 id="questionText"></h3>
+
+
+
+<div id="answerOptions" class="d-grid gap-2 mt-4"></div>
+
+
+
+<div id="answerFeedback" class="feedback mt-3" hidden></div>
+
+
+
+<div class="d-flex justify-content-between mt-4">
+
+
+<button class="btn btn-soft" id="restartQuiz">
+
+<i class="bi bi-arrow-counterclockwise"></i>
+
+Reiniciar
+
+</button>
+
+
+
+<button class="btn btn-brand" id="nextQuestion" disabled>
+
+Siguiente
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- 8. CHATBOT DE SESITO -->
+<!-- ================================= -->
+
+
+<section class="view container page-section" id="view-chat">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">ORIENTACIÓN EDUCATIVA</span>
+
+<h2>Sesito te orienta</h2>
+
+<p>
+
+Escribe una pregunta general y recibe información educativa.
+
+</p>
+
+</div>
+
+
+
+<div class="chat-shell">
+
+
+<div class="chat-head">
+
+<img src="assets/sesito-lado.png" alt="Sesito">
+
+<div>
+
+<strong>Sesito · EducSex</strong>
+
+<small>Asistente educativo automatizado</small>
+
+</div>
+
+<span class="online-dot"></span>
+
+</div>
+
+
+
+<div class="chat-messages" id="chatMessages">
+
+
+<div class="chat-bubble bot">
+
+¡Hola! Soy Sesito. 💗
+
+Puedo orientarte sobre derechos sexuales y reproductivos, embarazo adolescente, prevención y bienestar.
+
+¿Sobre qué tema te gustaría aprender?
+
+</div>
+
+
+</div>
+
+
+
+<form id="chatForm" class="chat-compose">
+
+
+<input
+type="text"
+id="chatInput"
+class="form-control"
+maxlength="300"
+placeholder="Escribe tu pregunta..."
+autocomplete="off"
+required
+>
+
+
+<button class="btn btn-brand">
+
+<i class="bi bi-send-fill"></i>
+
+</button>
+
+
+</form>
+
+
+
+<p class="chat-disclaimer">
+
+Este asistente utiliza respuestas automatizadas. No escribas información personal. No sustituye una consulta médica ni atención profesional.
+
+</p>
+
+
+</div>
+
+
+
+<div class="text-center mt-4">
+
+<img
+src="assets/sesito-frente.png"
+alt="Sesito"
+style="width:130px;max-height:150px;object-fit:contain;"
+>
+
+<p>¡Gracias por aprender con EducSex!</p>
+
+</div>
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- 9. PANEL DE USUARIO -->
+<!-- ================================= -->
+
+
+<section class="view container page-section" id="view-usuario">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">TU CUENTA</span>
+
+<h2>Mi espacio EducSex</h2>
+
+<p>Bienvenido a tu espacio personal.</p>
+
+</div>
+
+
+
+<div class="dashboard-card text-center">
+
+
+<img
+src="assets/sesito-frente.png"
+alt="Sesito"
+style="width:120px;height:120px;object-fit:contain;"
+>
+
+
+<h3 id="userName">Usuario</h3>
+
+<p id="userEmail"></p>
+
+
+
+<div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+
+
+<button class="btn btn-brand" data-view="cuestionario">
+
+<i class="bi bi-journal-check"></i>
+
+Realizar cuestionario
+
+</button>
+
+
+
+<button class="btn btn-outline-secondary" id="logoutUser">
+
+<i class="bi bi-box-arrow-right"></i>
+
+Cerrar sesión
+
+</button>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- 10. PANEL ADMINISTRADOR -->
+<!-- ================================= -->
+
+
+<section class="view container page-section" id="view-admin">
+
+
+<div class="section-heading">
+
+<span class="eyebrow">GESTIÓN DEL SISTEMA</span>
+
+<h2>Panel de administrador</h2>
+
+<p>
+
+Administra el directorio de centros de atención verificados.
+
+</p>
+
+</div>
+
+
+
+<div class="row g-4">
+
+
+<div class="col-lg-5">
+
+<div class="dashboard-card">
+
+
+<h3>
+
+<i class="bi bi-plus-circle"></i>
+
+Registrar centro
+
+</h3>
+
+
+
+<form id="centerForm" class="vstack gap-3">
+
+
+<label>
+
+Nombre del centro
+
+<input
+class="form-control"
+name="name"
+type="text"
+required
+>
+
+</label>
+
+
+
+<label>
+
+Dirección
+
+<input
+class="form-control"
+name="address"
+type="text"
+required
+>
+
+</label>
+
+
+
+<label>
+
+Latitud
+
+<input
+class="form-control"
+name="lat"
+type="number"
+step="any"
+required
+>
+
+</label>
+
+
+
+<label>
+
+Longitud
+
+<input
+class="form-control"
+name="lng"
+type="number"
+step="any"
+required
+>
+
+</label>
+
+
+
+<label>
+
+Teléfono
+
+<input
+class="form-control"
+name="phone"
+type="text"
+>
+
+</label>
+
+
+
+<button class="btn btn-brand">
+
+<i class="bi bi-save"></i>
+
+Guardar centro
+
+</button>
+
+
+</form>
+
+
+</div>
+
+</div>
+
+
+
+<div class="col-lg-7">
+
+<div class="dashboard-card">
+
+
+<h3>
+
+<i class="bi bi-list-ul"></i>
+
+Centros registrados
+
+</h3>
+
+
+
+<div id="adminCenters">
+
+No hay información disponible.
+
+</div>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<button class="btn btn-outline-secondary mt-4" id="logoutAdmin">
+
+<i class="bi bi-box-arrow-right"></i>
+
+Cerrar sesión
+
+</button>
+
+
+</section>
+
+
+
+</main>
+
+
+
+<!-- ================================= -->
+<!-- FOOTER -->
+<!-- ================================= -->
+
+
+<footer class="footer">
+
+
+<div class="container">
+
+
+<div class="row g-4">
+
+
+<div class="col-md-5">
+
+<h3>EDUCSEX</h3>
+
+<p>
+
+Villa Victoria · CECyTEM
+
+</p>
+
+<p>
+
+Plataforma educativa de información, orientación y redes de apoyo para jóvenes.
+
+</p>
+
+</div>
+
+
+
+<div class="col-md-3">
+
+<h4>Explorar</h4>
+
+<a href="#" data-view="aprende">Aprende</a>
+
+<a href="#" data-view="normativa">Derechos</a>
+
+<a href="#" data-view="mitos">Mitos y realidades</a>
+
+<a href="#" data-view="centros">Centros de apoyo</a>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<h4>Orientación</h4>
+
+<a href="#" data-view="chat">Sesito te orienta</a>
+
+<a href="#" data-view="cuestionario">Cuestionario</a>
+
+<a href="#" data-view="estadisticas">Estadísticas</a>
+
+</div>
+
+
+</div>
+
+
+
+<hr>
+
+
+
+<div class="text-center small">
+
+EducSex Villa Victoria · Proyecto académico CECyTEM
+
+<br>
+
+2026 · Todos los derechos reservados.
+
+</div>
+
+
+</div>
+
+
+</footer>
+
+
+
+<!-- ================================= -->
+<!-- MODAL DE INICIO DE SESIÓN -->
+<!-- ================================= -->
+
+
+<div class="modal fade" id="authModal" tabindex="-1">
+
+
+<div class="modal-dialog modal-dialog-centered">
+
+
+<div class="modal-content auth-modal">
+
+
+<div class="modal-header border-0">
+
+
+<h2 class="modal-title fs-4">
+
+Bienvenido a EducSex
+
+</h2>
+
+
+
+<button
+class="btn-close"
+data-bs-dismiss="modal"
+aria-label="Cerrar"
+></button>
+
+
+</div>
+
+
+
+<div class="modal-body">
+
+
+<div class="text-center mb-3">
+
+<img
+src="assets/sesito-saluda.png"
+alt="Sesito"
+style="width:110px;height:110px;object-fit:contain;"
+>
+
+</div>
+
+
+
+<div class="auth-tabs">
+
+
+<button class="active" data-auth="login">
+
+Iniciar sesión
+
+</button>
+
+
+
+<button data-auth="signup">
+
+Crear cuenta
+
+</button>
+
+
+</div>
+
+
+
+<form id="authForm" class="vstack gap-3 mt-4">
+
+
+<label>
+
+Correo electrónico
+
+<input
+class="form-control"
+id="authEmail"
+type="email"
+placeholder="correo@ejemplo.com"
+required
+>
+
+</label>
+
+
+
+<label>
+
+Contraseña
+
+<input
+class="form-control"
+id="authPassword"
+type="password"
+minlength="6"
+placeholder="Mínimo 6 caracteres"
+required
+>
+
+</label>
+
+
+
+<button class="btn btn-brand" id="authSubmit">
+
+Iniciar sesión
+
+</button>
+
+
+
+<div id="authMessage" role="status"></div>
+
+
+</form>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<!-- ================================= -->
+<!-- NOTIFICACIONES -->
+<!-- ================================= -->
+
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+
+<div id="appToast" class="toast">
+
+
+<div class="toast-body" id="toastText">
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<!-- ================================= -->
+<!-- LIBRERÍAS -->
+<!-- ================================= -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+
+
+<!-- CONFIGURACIÓN DE SUPABASE -->
+
+<script src="config.js"></script>
+
+
+
+<!-- FUNCIONES JAVASCRIPT -->
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>
